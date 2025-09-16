@@ -1,6 +1,6 @@
 ## Overview
 
-Conspira.fi will be the **distribution + narrative layer** for conspiracy-themed prediction markets, while [PMX](https://pmx.trade/markets) provides the **infrastructure** (liquidity, settlement, outcome tokens). The \$MOCK token captures value through **buy & burn mechanics**, access, and future staking rewards.
+[Conspira.fi](https://conspira.fi) will be the **distribution + narrative layer** for conspiracy-themed prediction markets, while [PMX](https://pmx.trade/markets) provides the **infrastructure** (liquidity, settlement, outcome tokens). The \$MOCK token captures value through **buy & burn mechanics**, access, and future staking rewards.
 
 * **PMX = Engine** (markets, LP infra, resolution)
 * **Conspira.fi = Arena** (conspiracy narrative, memes, distribution)
