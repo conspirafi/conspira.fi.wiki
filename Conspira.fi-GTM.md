@@ -10,7 +10,7 @@
 
 ## Phase 1 — Simple & Viral
 
-**Goal:** Launch Conspira.fi as the meme distribution hub. Use PMX infra to power markets. Drive fees → burn \$MOCK.
+**Goal:** Launch Conspira.fi as the conspiracy prediction market distribution hub. Use PMX infra to power markets. Drive fees → burn \$MOCK.
 
 * **Weekly Market Launch**
 
