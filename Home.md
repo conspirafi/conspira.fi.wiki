@@ -1,1 +1,1 @@
-Welcome to the conspira.fi wiki!
+[Conspiradi GTM](https://github.com/conspirafi/conspira.fi/wiki/Conspira.fi-GTM)
