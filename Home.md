@@ -1,1 +1,1 @@
-[Conspiradi GTM](https://github.com/conspirafi/conspira.fi/wiki/Conspira.fi-GTM)
+[Conspirafi GTM](https://github.com/conspirafi/conspira.fi/wiki/Conspira.fi-GTM)
